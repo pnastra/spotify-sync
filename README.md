@@ -69,6 +69,8 @@ cp config.example.json config.json
   "audio": ["youtube-music"],
   "prune": false,
   "official_only": false,
+  "english_search": true,
+  "log_dir": "logs",
   "playlists": [
     { "name": "Swim Mix", "url": "https://open.spotify.com/playlist/…" },
     "https://open.spotify.com/playlist/…"

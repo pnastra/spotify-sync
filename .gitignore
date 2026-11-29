@@ -37,3 +37,10 @@ __pycache__/
 # run logs
 logs/
 *.log
+
+# Claude Code local settings (can hold machine-specific permissions)
+.claude/settings.local.json
+
+# Editor folders
+.vscode/
+.idea/
